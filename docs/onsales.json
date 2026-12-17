@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-17T01:07:27.539359+00:00",
+  "generated": "2026-12-17T07:15:00.519533+00:00",
   "artists_watched": 50,
-  "events_swept": 869,
+  "events_swept": 891,
   "truncated": false,
   "watched_count": 0,
-  "big_count": 64,
-  "other_count": 805,
+  "big_count": 63,
+  "other_count": 828,
   "baseline_run": false,
-  "new_count": 9,
-  "soon_count": 0,
+  "new_count": 0,
+  "soon_count": 2,
   "windows": [
     {
       "artist": "Boosie BadAzz",
