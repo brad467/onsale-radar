@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-25T15:55:18.911317+00:00",
+  "generated": "2026-12-25T21:03:46.736380+00:00",
   "artists_watched": 50,
-  "events_swept": 249,
+  "events_swept": 258,
   "truncated": false,
   "watched_count": 0,
-  "big_count": 8,
-  "other_count": 241,
+  "big_count": 9,
+  "other_count": 249,
   "baseline_run": false,
   "new_count": 0,
-  "soon_count": 0,
+  "soon_count": 1,
   "windows": [
     {
       "artist": "Ms. Jody",
